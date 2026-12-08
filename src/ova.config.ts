@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Reconhecer o conceito de ordenação estável e de passagens.",
     "Comparar a estratégia manual com a execução automatizada.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
